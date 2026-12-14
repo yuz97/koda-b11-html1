@@ -1,11 +1,28 @@
-# HTML (Hyper Text Markup Language)
+# Coklat Krakakoa
 
-## bagian-bagian HTML
+Halaman web profil dan katalog sederhana berbasis HTML yang memperkenalkan **Krakakoa**, merek cokelat _craft_ lokal asal Indonesia.
 
-- `<!doctype html>` : deklarasi tipe dokumen di baris paling atas file HTML untuk memberi tahu browser bahwa halaman ini memakai standar HTML5.
+## Konten Halaman
 
-- `<head>` : <head> dalam HTML adalah wadah untuk metadata (informasi tentang dokumen web) yang ditempatkan di antara tag <html> dan <body>. Isi <head> umumnya tidak tampil langsung di area konten halaman, melainkan dibaca oleh browser dan mesin pencari untuk memahami cara memproses halaman tersebut.
+- **Header & Gambar Produk**: Menampilkan judul utama serta foto ilustrasi cokelat (`coklat.jpeg`).
+- **Artikel Profil**: Penjelasan singkat mengenai asal-usul biji kakao organik dari Sumatra, Sulawesi, dan Bali, disertai kutipan (`<q>`) dan teks berjalan (`<marquee>`).
+- **Pilihan Produk**: Daftar varian produk unggulan seperti _Blinkies Sweet & Salty_, _100% Dark Chocolate_, _Single Origin_, _Flavoured & Arenga_, hingga _Chocolate Bark & Hampers_.
+- **Footer**: Informasi hak cipta halaman.
 
-- `<meta charset="UTF-8" />` : tag HTML yang memberi tahu browser untuk membaca dan menampilkan teks halaman web menggunakan pengkodean karakter UTF-8.
+## Cara Menjalankan
 
-- `<meta name="viewport" content="width=device-width, initial-scale=1.0" />` : Tag HTML berfungsi untuk mengatur ukuran dan tingkat zoom halaman web agar tampil responsif di berbagai layar, terutama di HP atau tablet.
+1. Pastikan file gambar `coklat.jpeg` berada di folder yang sama dengan file HTML.
+2. Buka file HTML (misalnya `index.html`) menggunakan browser pilihanmu.
+
+## Struktur File
+
+```text
+.
+├── index.html    # Halaman utama profil dan daftar produk
+├── coklat.jpeg   # Gambar produk cokelat
+└── README.md     # Dokumentasi proyek
+```
+
+## Gambar
+
+![kokoa](coklat.jpeg)
