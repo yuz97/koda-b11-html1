@@ -4,6 +4,10 @@ body {
   margin: 0;
 }
 
+body > p {
+  padding: 15px;
+}
+
 h1 {
   text-align: center;
   color: rgb(98, 14, 14);
@@ -62,6 +66,10 @@ article > p > b {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 15px;
   text-align: center;
+}
+
+.referensi {
+  padding: 15px;
 }
 
 footer {
