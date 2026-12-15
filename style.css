@@ -10,7 +10,7 @@ h1 {
 }
 
 .image {
-    text-align: center;
+  text-align: center;
 }
 
 article > p {
@@ -21,14 +21,13 @@ article > p {
   padding: 20px;
 }
 
-article > p > span{
-    font-size: 50px;
+article > p > span {
+  font-size: 50px;
 }
 
-article > p > b{
-    color: rgb(31 71 53)
+article > p > b {
+  color: rgb(31 71 53);
 }
-
 
 .quotes {
   text-align: center;
@@ -56,21 +55,22 @@ article > p > b{
 .variant > ul {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 15px;
-  color: rgb(98, 14, 14)
-    "
+  color: rgb(98, 14, 14);
 }
 
 .description {
-   font-family: Arial, Helvetica, sans-serif;
-   font-size: 15px;
-   text-align:center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  text-align: center;
 }
 
 footer {
-    text-align: center;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    font-size: 15px;
-    background-color:rgb(225 185 83);
-    padding: 10px;
-    border-top: 1px solid rgb(98, 14, 14);
+  text-align: center;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-size: 15px;
+  background-color: rgb(225 185 83);
+  padding: 10px;
+  border-top: 1px solid rgb(98, 14, 14);
 }
